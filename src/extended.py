@@ -52,7 +52,7 @@ def generar_pasos_euclides(a: int, b: int) -> list[str]:
     for dividendo, divisor, cociente, residuo in divisiones:
         pasos.append(f"{dividendo} = {divisor}*{cociente} + {residuo}")
 
-        if residuo != 0:
+        if residuo != 0 and cociente != 0:
             ecuaciones[residuo] = (dividendo, cociente, divisor)
 
     mcd = divisiones[-1][1]
